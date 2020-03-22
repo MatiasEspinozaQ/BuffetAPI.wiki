@@ -1,13 +1,13 @@
-La representación de data en REST se llama Resource, y se usa para tener una naming convention consistente. Esto tendrá el beneficio de que sea mucho más facil trabajar con la API y el proyecto estará más ordernado que siempre es un beneficio al momento de hacer debuging o mantención.
+La representación de data en REST se llama Resource, y se usa para tener una naming convention consistente. Esto tendrá el beneficio de que sea mucho más fácil trabajar con la API y el proyecto estará más ordenado que siempre es un beneficio al momento de hacer debuging o manutención.
 
 ***
 
 # Convenciones varias
 * Usar / para definir jerarquía
 * No terminar las URL con /
-* Separar palabras con guióne '-'. Por ejemplo, 'user-admin' en vez de 'UserAdmin'
-* No usar guión bajo '_' . Algunos navegadores los esconden y puede generar errores a veces.
-* Usar minusculas siempre para mantener consistencia
+* Separar palabras con guiones '-'. Por ejemplo, 'user-admin' en vez de 'UserAdmin'
+* No usar guion bajo '_' . Algunos navegadores los esconden y puede generar errores a veces.
+* Usar minúsculas siempre para mantener consistencia
 * No usar la extensión de los archivos como .xml
 
 ***
@@ -21,8 +21,8 @@ En general, hay que usar sustantivos, excepto en casos especificos como los cont
 
 ***
 
-# Arqutipos de Resource
-Los Resources se pueden clasificar en distintos arquetipos para clasificarlos y, además, no hacer que un resource haga demaciado. 
+# Arquetipos de Resource
+Los Resources se pueden clasificar en distintos arquetipos para clasificarlos y, además, no hacer que un resource haga demasiado. 
 
 Si un resource clasifica como más de uno a la vez, probablemente se debería separar en dos separados.
 
@@ -34,21 +34,21 @@ Si un resource clasifica como más de uno a la vez, probablemente se debería se
 `domain.com/user-admin/users`
 
 ## Document
-  * Un objeto unico, similar a una instancia de un objeto o una fila en una tabla. Se pueden visualizar como un objeto dentro de una colección o no. **Usar singular**
+  * Un objeto único, similar a una instancia de un objeto o una fila en una tabla. Se pueden visualizar como un objeto dentro de una colección o no. **Usar singular**
 
   `domain/resource/collection/document`
 
   `domain.com/user-admin/users`
 
 ## Store
-  * Es un repositorio de recursos que maneja el cliente. Es para cosas que el cliente le hace CRUD a los registros. **Usar prular**
+  * Es un repositorio de recursos que maneja el cliente. Es para cosas que el cliente le hace CRUD a los registros. **Usar plural**
 
   `domain/resource/collection/document/store`
 
   `domain.com/user-admin/users/{user_id}/services`
 
 ## Controller
-  * Es una acción, como un metodo con argumentos y salidas. No usar tanto, se prefiere el uso de HTTP Request Methods, pero para otras funcionalidades esar este arquetipo **Usar verbos**
+  * Es una acción, como un método con argumentos y salidas. No usar tanto, se prefiere el uso de HTTP Request Methods, pero para otras funcionalidades se puede usar este arquetipo **Usar verbos**
 
   `domain/resource/collection/controller`
 
